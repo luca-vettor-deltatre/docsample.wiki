@@ -8,7 +8,7 @@
 * Improvement
 * Bug fixing
 
-# Full documentation
+# Product
 ## Concepts
 * Core architecture
 * Integration layers
