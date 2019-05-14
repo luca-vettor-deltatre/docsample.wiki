@@ -9,15 +9,15 @@
 * Bug fixing
 
 # Product
-## Concepts
+### Concepts
 * Core architecture
 * Integration layers
 * Deploy approach
-## Scenarios
+### Scenarios
 * "Hello world!" scenario
 * Simplest complete scenario
-## How to
+### How to
 * Deploy
 * Configure
-## Known issues
+### Known issues
 * Limitations
