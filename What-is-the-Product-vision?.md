@@ -1,1 +1,1 @@
-This is why we exists.
+This is why we exists: we are the best product, no matter the price we charge.
