@@ -1,0 +1,1 @@
+These are vision and mission of the product
