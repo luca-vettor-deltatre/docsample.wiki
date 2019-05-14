@@ -11,3 +11,5 @@
 # Full documentation
 ## Concepts
 ## Scenarios
+## How to
+## Known issues
